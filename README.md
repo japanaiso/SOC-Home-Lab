@@ -92,33 +92,35 @@ Essa etapa permitiu relacionar as falhas de autenticação identificadas pelo Ev
 
 ## 6. Evidências do laboratório
 
-As evidências visuais demonstram as principais etapas de implementação e validação do ambiente.
-
-> As imagens abaixo serão adicionadas à medida que os arquivos forem organizados no repositório.
+As evidências visuais demonstram as principais etapas de implementação, monitoramento e validação do laboratório.
 
 ### Endpoint monitorado
 
-![Dashboard do Wazuh](EVIDENCIAS/02-Dashboard/dashboard-agente.png)
+![Dashboard do Wazuh](EVIDENCIAS/01-Dashboard/01-dashboard-lista-de-agentes.png)
 
 *Agente Windows PC-DIGO registrado e ativo no Dashboard do Wazuh.*
 
 ### Coleta de eventos Windows
 
-![Evento Windows 4625](EVIDENCIAS/04-Eventos-Windows/evento-4625.png)
+![Evento Windows 4625](EVIDENCIAS/02-Eventos-Windows/02-evento-4625-falha-autenticacao.png)
 
-*Consulta de registros de falha de autenticação do Windows.*
+*Registro de falha de autenticação do Windows, identificado pelo evento 4625.*
 
 ### Regra personalizada
 
-![Regra personalizada 100100](EVIDENCIAS/05-Brute-Force/alerta-regra-100100.png)
+![Alerta da regra personalizada 100100](EVIDENCIAS/03-Regra-Personalizada/14-alerta-regra-personalizada-100100.png)
 
-*Alerta gerado pela regra personalizada após o teste controlado.*
+*Alerta gerado pela regra personalizada após o teste controlado de múltiplas falhas de autenticação.*
 
 ### Investigação de eventos
 
-![Evento original 4625](EVIDENCIAS/06-Investigacao-Incidentes/evento-original-4625.png)
+![Correlação do alerta 100100](EVIDENCIAS/04-Investigacao/15A-correlacao-alerta-100100.png)
 
-*Detalhamento do evento original utilizado durante a investigação.*
+*Correlação do alerta personalizado com os registros de falha de autenticação.*
+
+![Evento original 4625](EVIDENCIAS/04-Investigacao/15B-evento-original-4625.png)
+
+*Detalhamento do evento original do Windows utilizado durante a investigação.*
 
 ## 7. Resultados obtidos
 
