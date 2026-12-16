@@ -4,7 +4,6 @@ Laboratório prático de Segurança da Informação voltado ao monitoramento de 
 
 **Autor:** Rodrigo Nakamine Dos Santos  
 **Área:** Segurança da Informação | SOC | Blue Team  
-**GitHub:** [@japanaiso](https://github.com/japanaiso)
 
 ---
 
